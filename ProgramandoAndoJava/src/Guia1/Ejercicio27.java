@@ -1,23 +1,21 @@
 package Guia1;
 
-import java.util.Scanner;
+import javax.swing.JOptionPane;
 
 public class Ejercicio27 {
-    
-    public void MostraFiguraCuadrada(){
+    public void MostraFiguraCuadrada() {
+        String entrada = JOptionPane.showInputDialog(null, "Ingrese de cuanto va a ser el cuadrado:");
+        int tamanoCuadrado = Integer.parseInt(entrada);
 
-        System.out.println("Ingrese de cuanto va ser el cuadrado ");
-        Scanner IngresoCuadrado=new Scanner(System.in);
+        String figura = "";
 
-        int TamanoCuadrado=IngresoCuadrado.nextInt();
-
-        for (int g=1 ; g<TamanoCuadrado;g++){
-
-            for (int z=1 ;z<TamanoCuadrado;z++){
-                System.out.print("*");
+        for (int g = 1; g <= tamanoCuadrado; g++) {
+            for (int z = 1; z <= tamanoCuadrado; z++) {
+                figura += "*  ";
             }
-            System.out.println("");
+            figura += "\n"; 
         }
-    }
 
+        JOptionPane.showMessageDialog(null, figura);
+    }
 }
