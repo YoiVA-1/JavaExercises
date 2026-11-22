@@ -5,8 +5,7 @@ import javax.swing.JOptionPane;
 public class EjemploTryCatch {
 
     public void Calculadora() {
-        JOptionPane.showMessageDialog(null, "Bienvenido a la Guia 2 \n " +
-                "Aqui Aprenderas a usar Try catch");
+        JOptionPane.showMessageDialog(null, "Bienvenido a la Guia 2 \n " + "Aqui Aprenderas a usar Try catch");
 
         int numeroA = ingresarEnteros();
         int numeroB = ingresarEnteros();

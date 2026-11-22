@@ -7,8 +7,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        int opcion = Integer.parseInt(
-                JOptionPane.showInputDialog(null, "Bienvenido A Programando Ando \n"
+        int opcion = Integer.parseInt(JOptionPane.showInputDialog(null, "Bienvenido A Programando Ando \n"
                         + "Aqui Aprenderas Java  \n"
                         + "Ingrese una opcion para El Programa\n"
                         + "1.Ejercicio Guia 1\n"
