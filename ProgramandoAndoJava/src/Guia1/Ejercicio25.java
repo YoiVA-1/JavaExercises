@@ -4,7 +4,7 @@ import javax.swing.JOptionPane;
 
 public class Ejercicio25 {
 
-    public static void NumeroMenor(){
+    public void NumeroMenor(){
         int[] numeros = {7, 5, 3, 6, 9, 32, 20, 2, 9, 10};
         int mayor = 0;
         String acumulador = "";

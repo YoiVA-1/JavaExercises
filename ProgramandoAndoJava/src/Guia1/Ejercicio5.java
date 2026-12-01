@@ -1,7 +1,5 @@
 package Guia1;
 
-import java.util.Scanner;
-
 import javax.swing.JOptionPane;
 
 //Pida un anio y determine si es bisiesto. 

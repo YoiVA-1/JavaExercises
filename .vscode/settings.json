@@ -1,0 +1,6 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "ProgramandoAndoJava/src/lib/sqlite-jdbc-3.53.2.0.jar"
+  ]
+}
